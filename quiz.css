@@ -1,0 +1,171 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  background: url('https://static.vecteezy.com/system/resources/previews/001/895/642/non_2x/question-mark-on-blue-background-paper-art-style-vector.jpg') no-repeat center center fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-size: cover;
+  transition: all 0.3s ease;
+}
+
+.quiz-container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  width: 360px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease-in-out;
+  animation: fadeIn 0.6s ease forwards;
+}
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(-20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+
+h1, h2 {
+  text-align: center;
+  color: #333;
+  text-transform: uppercase;
+}
+
+#start-screen h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+h2 {
+  font-size: 22px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 20px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+input[type="radio"] {
+  margin-right: 15px;
+  cursor: pointer;
+  transform: scale(1.2);
+  transition: transform 0.2s ease;
+}
+
+input[type="radio"]:checked {
+  transform: scale(1.3);
+  transition: transform 0.2s ease;
+}
+label {
+  cursor: pointer;
+  font-size: 18px;
+  color: #444;
+  transition: color 0.3s ease;
+}
+
+label:hover {
+  color: #6a11cb;
+}
+button {
+  background: #6a11cb;
+  background: linear-gradient(90deg, #2575fc 0%, #6a11cb 100%);
+  color: #fff;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  width: 100%;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  margin-top: 25px;
+}
+button:hover {
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.hidden {
+  display: none;
+}
+#instructions-screen p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666;
+}
+.result-container {
+  text-align: center;
+}
+
+.result-container h2 {
+  font-size: 24px;
+  color: #333;
+}
+
+.result-container button {
+  font-size: 16px;
+  margin-top: 30px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: #28a745;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.result-container button:hover {
+  background-color: #218838;
+}
+#submit {
+  background-color: #28a745;
+}
+
+#submit:hover {
+  background-color: #218838;
+}
+.btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 10px 22px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #2575fc 0%, #6a11cb 100%);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+}
+
+.btn:active {
+  transform: translateY(2px);
+}

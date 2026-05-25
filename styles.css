@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  color: #333;
+}
+
+/* Container Card Style */
+.container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 40px 20px;
+  text-align: center;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header h1 {
+  font-size: 48px;
+  margin-bottom: 5px;
+}
+
+.highlight {
+  background: linear-gradient(45deg, #007acc, #00c6ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.title {
+  font-size: 20px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Navigation */
+nav {
+  margin: 20px 0;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #007acc;
+  font-weight: 500;
+  position: relative;
+}
+
+/* Underline hover effect */
+nav a::after {
+  content: '';
+  width: 0;
+  height: 2px;
+  background: #007acc;
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+
+  object-fit: cover;
+  object-position: center top; /* head वर focus */
+
+  display: block;
+  margin: 40px auto 20px auto;
+
+  border: 6px solid white;
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.3);
+
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 35px rgba(0, 123, 255, 0.5);
+}
+
+/* Bio */
+.bio {
+  font-size: 18px;
+  margin-top: 20px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Buttons */
+.buttons {
+  margin: 30px 0;
+}
+
+.btn {
+  padding: 12px 25px;
+  margin: 10px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.primary {
+  background: linear-gradient(45deg, #007acc, #00c6ff);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.5);
+}
+
+/* Secondary Button */
+.secondary {
+  border: 2px solid #007acc;
+  color: #007acc;
+}
+
+.secondary:hover {
+  background: #007acc;
+  color: white;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  color: #666;
+}
+
+/* Social Links */
+.social a {
+  margin: 0 12px;
+  color: #007acc;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: #005f99;
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  .bio {
+    font-size: 16px;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+}

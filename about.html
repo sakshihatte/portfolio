@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Me</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #ffffff);
+      margin: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 40px;
+      text-align: center;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #007bff;
+      font-size: 36px;
+    }
+
+    /* Avatar Styling */
+    .avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+
+  object-fit: cover;
+  object-position: center top; /* head वर focus */
+
+  display: block;
+  margin: 40px auto 20px auto;
+
+  border: 6px solid white;
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.3);
+
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 35px rgba(0, 123, 255, 0.5);
+}
+    /* Text */
+    p {
+      max-width: 650px;
+      margin: auto;
+      font-size: 17px;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    /* Button */
+    .btn {
+      padding: 12px 25px;
+      background: linear-gradient(45deg, #007bff, #00c6ff);
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      display: inline-block;
+      margin-top: 25px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,123,255,0.4);
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>About Me</h1>
+
+  <img src="myimage.JPG" class="avatar">
+
+  <p>
+    I am a passionate <b>Web Developer</b> with knowledge of HTML, CSS, JavaScript, Python, and Django.
+    I enjoy building modern, user-friendly, and responsive websites and web applications.
+    I am always eager to learn new technologies and improve my skills.
+  </p>
+
+  <a href="index.html" class="btn">⬅ Back to Home</a>
+
+</div>
+
+</body>
+</html>

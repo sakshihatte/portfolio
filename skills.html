@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Skills</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #ffffff);
+      margin: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 40px;
+      text-align: center;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #007bff;
+      margin-bottom: 30px;
+    }
+
+    /* Skill Box */
+    .skill {
+      text-align: left;
+      margin: 20px 0;
+    }
+
+    .skill-name {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    /* Progress Bar */
+    .progress {
+      width: 100%;
+      background: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 12px;
+      border-radius: 20px;
+      background: linear-gradient(45deg, #007bff, #00c6ff);
+      width: 0;
+      animation: load 2s forwards;
+    }
+
+    /* Different skill levels */
+    .html { width: 95%; }
+    .css { width: 90%; }
+    .js { width: 80%; }
+    .python { width: 85%; }
+    .django { width: 75%; }
+    .mysql { width: 70%; }
+    .bootstrap { width: 85%; }
+
+    @keyframes load {
+      from { width: 0; }
+    }
+
+    /* Button */
+    .btn {
+      padding: 12px 25px;
+      background: linear-gradient(45deg, #007bff, #00c6ff);
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      display: inline-block;
+      margin-top: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,123,255,0.4);
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>My Skills</h1>
+
+  <div class="skill">
+    <div class="skill-name">HTML</div>
+    <div class="progress"><div class="progress-bar html"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-name">CSS</div>
+    <div class="progress"><div class="progress-bar css"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-name">JavaScript</div>
+    <div class="progress"><div class="progress-bar js"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-name">Python</div>
+    <div class="progress"><div class="progress-bar python"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-name">Django</div>
+    <div class="progress"><div class="progress-bar django"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-name">MySQL</div>
+    <div class="progress"><div class="progress-bar mysql"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-name">Bootstrap</div>
+    <div class="progress"><div class="progress-bar bootstrap"></div></div>
+  </div>
+
+  <a href="index.html" class="btn">⬅ Back to Home</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple Quiz App</title>
+  <link rel="stylesheet" href="quiz.css"/>
+</head>
+<body>
+  <div id="start-screen" class="screen">
+    <h1>Welcome to the Quiz</h1>
+    <button id="instructions-btn">Instructions</button>
+    <button id="start-quiz-btn">Start Quiz</button>
+  </div>
+  <div id="instructions-screen" class="screen hidden">
+    <h2>How to Play</h2>
+    <p>1. Select one answer for each question.<br>2. Submit to go to the next question.<br>3. Your score will be shown at the end.</p>
+    <button id="back-btn">Back</button>
+  </div>
+  <div id="quiz-screen" class="quiz-container hidden">
+    <h2 id="question">Question text</h2>
+    <ul>
+      <li><input type="radio" name="answer" id="a" class="answer"><label for="a" id="a_text">Answer A</label></li>
+      <li><input type="radio" name="answer" id="b" class="answer"><label for="b" id="b_text">Answer B</label></li>
+      <li><input type="radio" name="answer" id="c" class="answer"><label for="c" id="c_text">Answer C</label></li>
+      <li><input type="radio" name="answer" id="d" class="answer"><label for="d" id="d_text">Answer D</label></li>
+    </ul>
+    <button id="submit">Submit</button>
+  </div>
+  <div id="result-screen" class="screen hidden"></div>
+
+  <script src="script.js"></script>
+  <a href="projects.html" class="btn">⬅ Back to Projects</a>
+</body>
+</html>
